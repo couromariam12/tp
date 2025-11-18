@@ -31,7 +31,7 @@ void ajouterApres(Etudiant *liste) {
         printf("ID introuvable !\n");
         return;
     }
-
+    
     Etudiant *nv = malloc(sizeof(Etudiant));
     printf("ID Kairos : "); scanf("%d", &nv->id);
     printf("Nom : "); scanf("%s", nv->nom);
